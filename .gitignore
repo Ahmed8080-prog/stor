@@ -21,3 +21,4 @@ ios/Runner.xcworkspace/
 ios/.symlinks/
 ios/Flutter/Flutter.framework/
 ios/Flutter/Flutter.podspec
+.env
