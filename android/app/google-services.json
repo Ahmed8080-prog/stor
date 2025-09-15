@@ -1,0 +1,155 @@
+{
+  "project_info": {
+    "project_number": "755769546542",
+    "firebase_url": "https://housing-a2432-default-rtdb.firebaseio.com",
+    "project_id": "housing-a2432",
+    "storage_bucket": "housing-a2432.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755769546542:android:f4c72d2818e657fd6cccbf",
+        "android_client_info": {
+          "package_name": "com.example.fashion_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "755769546542-q7tnc54id7kqa6k8jaesb161nhfl8ql3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4kypd0_Uu3kSg06UqZj6jPHihytez1HY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "755769546542-q7tnc54id7kqa6k8jaesb161nhfl8ql3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "755769546542-d8k76a0itocstip146bfcig14136smfg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tStore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755769546542:android:aea2acc8bb10dc526cccbf",
+        "android_client_info": {
+          "package_name": "com.example.stor_ross"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "755769546542-q7tnc54id7kqa6k8jaesb161nhfl8ql3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4kypd0_Uu3kSg06UqZj6jPHihytez1HY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "755769546542-q7tnc54id7kqa6k8jaesb161nhfl8ql3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "755769546542-d8k76a0itocstip146bfcig14136smfg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tStore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755769546542:android:4e80791ef504b4c06cccbf",
+        "android_client_info": {
+          "package_name": "com.example.t_store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "755769546542-q7tnc54id7kqa6k8jaesb161nhfl8ql3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4kypd0_Uu3kSg06UqZj6jPHihytez1HY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "755769546542-q7tnc54id7kqa6k8jaesb161nhfl8ql3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "755769546542-d8k76a0itocstip146bfcig14136smfg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tStore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755769546542:android:7c4dc9e4055e88e26cccbf",
+        "android_client_info": {
+          "package_name": "com.example.untitled8"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "755769546542-q7tnc54id7kqa6k8jaesb161nhfl8ql3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4kypd0_Uu3kSg06UqZj6jPHihytez1HY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "755769546542-q7tnc54id7kqa6k8jaesb161nhfl8ql3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "755769546542-d8k76a0itocstip146bfcig14136smfg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tStore"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
